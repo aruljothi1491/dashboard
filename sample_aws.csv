@@ -1,6 +1,6 @@
-date,service,resource_id,region,state,cost_usd,daily_budget_usd
-2026-12-24,Amazon EC2,i-0a1b2c3d4e5f67890,us-east-1,active,4.20,8.00
-2026-12-24,Amazon RDS,db-prod-01,us-east-1,active,18.75,15.00
-2026-12-24,Amazon EC2,i-0idle000000000001,us-west-2,idle,2.10,5.00
-2026-12-24,Amazon S3,bucket-logs,us-east-1,active,0.42,1.00
-2026-12-25,Amazon EC2,i-0idle000000000001,us-west-2,idle,0.00,5.00
+Service,2026-11-01,2026-12-01
+Amazon EC2 - Compute,450.00,480.00
+EC2 - Other,110.00,195.00
+Amazon Bedrock,40.00,165.00
+Amazon CloudWatch,25.00,52.00
+Amazon S3,30.00,32.00
