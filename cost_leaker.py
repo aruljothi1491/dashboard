@@ -103,6 +103,6 @@ def analyze_aws_csv(file_path: str):
 
 if __name__ == "__main__":
     if len(sys.argv) < 2:
-        print("Usage: python cost_leak_checker.py <path_to_aws_cost_explorer.csv>")
+        print("Usage: python cost_leaker.py <path_to_aws_cost_explorer.csv>")
         sys.exit(1)
     analyze_aws_csv(sys.argv[1])
